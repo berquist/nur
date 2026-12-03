@@ -151,17 +151,17 @@
     },
     "nixpkgs-qchem": {
       "locked": {
-        "lastModified": 1796137689,
-        "narHash": "sha256-PGI4+9ZEYM9tImO3SZts1tsQyJa7LcqlX5NkbIjPkHQ=",
+        "lastModified": 1796270084,
+        "narHash": "sha256-WowmFGFQDIJsMAJr7y22EmMw8niYwCMvD4MToNsxCV4=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "56a7b2577408b82c79af92cfb9513f46216d6816",
+        "rev": "d23cfde05cabf11b234a1075f2edbccba6d2006f",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "56a7b2577408b82c79af92cfb9513f46216d6816",
+        "rev": "d23cfde05cabf11b234a1075f2edbccba6d2006f",
         "type": "github"
       }
     },
