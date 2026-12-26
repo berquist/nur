@@ -43,7 +43,7 @@
     # Pinning it by hand rather than reading nixos-qchem's lock at eval time is
     # deliberate: flakes offer no supported way to reach a transitive input's
     # locked revision, and `follows` cannot express "match the dependency".
-    nixpkgs-qchem.url = "github:NixOS/nixpkgs/d23cfde05cabf11b234a1075f2edbccba6d2006f";
+    nixpkgs-qchem.url = "github:NixOS/nixpkgs/87a5818cb70765cbd25c133916b16fb1c406d125";
 
     # cclib is not in nixpkgs and upstream carries its own flake, so take it
     # from there rather than repackaging.  Only overlays.default is used — a
